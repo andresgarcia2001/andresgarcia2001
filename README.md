@@ -20,27 +20,21 @@ Currently working at **For It Software Factory**, developing recruiting and inte
 ## Tech Stack
 
 **Languages**
-
 Java, JavaScript, TypeScript
 
 **Frontend**
-
 React, Next.js, TailwindCSS, HTML, CSS
 
 **Backend**
-
 Node.js, Express, REST APIs, OAuth 2.0, JWT
 
 **Databases and Data**
-
 PostgreSQL, SQL, Prisma, SPSS, Excel, Google Sheets, Power BI
 
 **Testing and Practices**
-
 Cypress, Vitest, TDD, Clean Architecture, Clean Code, CI/CD
 
 **Tools**
-
 Git, GitHub, GitHub Actions, VS Code
 
 ## Experience Highlights
