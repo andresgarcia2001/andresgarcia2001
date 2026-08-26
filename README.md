@@ -20,7 +20,7 @@ Currently working at **For It Software Factory**, developing recruiting and inte
 ## Tech Stack
 
 **Languages**
-Java, JavaScript, TypeScript
+Python, JavaScript, TypeScript
 
 **Frontend**
 React, Next.js, TailwindCSS, HTML, CSS
