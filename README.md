@@ -1,72 +1,33 @@
-Hi, I'm Andrés Garcia
-
 [![GitHub](https://img.shields.io/badge/GitHub-andresgarcia2001-181717?style=flat-square&logo=github)](https://github.com/andresgarcia2001)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-andres--garcia1-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/andres-garcia1)
 [![Email](https://img.shields.io/badge/Email-anndres2001%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anndres2001@gmail.com)
 
-I'm a developer with a background in Social Science, data analysis, and operational reporting. I build web applications, internal tools, and data-oriented solutions with a strong focus on clean code, testing, and maintainable architecture.
+# Hi, I'm Andrés Garcia
 
-Currently developing at **For It Software Factory** with **TypeScript, React, Next.js, Node.js, PostgreSQL, Prisma, and GitHub Actions**.
+I'm a full stack developer with a background in social science, data analysis, and applied research, and that still shapes the way I work: I like understanding problems before jumping into solutions.
 
-## What I Do
+I enjoy building web applications, internal tools, and data-oriented projects. I care about writing code that is clear, maintainable, and useful for the people who actually use the product.
 
-- Build full stack web applications with React, Next.js, Node.js, Express, and TypeScript.
-- Design and work with relational databases using PostgreSQL, SQL, and Prisma.
-- Write tests with Cypress and Vitest to improve reliability and maintainability.
-- Apply Clean Architecture, Clean Code, TDD, and functional programming practices.
-- Create reports, dashboards, and operational analysis using Excel, Google Sheets, Power BI, and data tools.
-- Connect technical work with analytical thinking from Political Science and quantitative methodology.
+## About me
 
-## Tech Stack
+- I studied Political Science at Universidad de Buenos Aires, with a focus on empirical analysis, applied research, and quantitative methodology.
+- I trained as a Full Stack Web Developer at Fundación Formar.
+- I also completed a SAP Integration Bootcamp at Accenture, where I learned about integration flows, APIs, authentication, monitoring, and event-driven architecture.
+- At For It Software Factory, I worked as a Full Stack Web Developer in Scrum teams, building features, collaborating with other developers, reviewing code, testing, and learning how to work better in a real team environment.
 
-**Languages**
-Python, JavaScript, TypeScript
+## What I work with
 
-**Frontend**
-React, Next.js, TailwindCSS, HTML, CSS
+I usually work with React, Next.js, TypeScript, Node.js, Express, PostgreSQL, Prisma, Python, Git, GitHub, Cypress, Vitest, Excel, Google Sheets, and Power BI.
 
-**Backend**
-Node.js, Express, REST APIs, OAuth 2.0, JWT
+More than the tools themselves, I'm interested in learning how to use them well: writing cleaner code, improving architecture, testing important behavior, and building things that can grow without becoming hard to maintain.
 
-**Databases and Data**
-PostgreSQL, SQL, Prisma, SPSS, Excel, Google Sheets, Power BI
+## Featured project
 
-**Testing and Practices**
-Cypress, Vitest, TDD, Clean Architecture, Clean Code, CI/CD
+### Territorial viewer for Argentine provinces
 
-**Tools**
-Git, GitHub, GitHub Actions, VS Code
+One of my main projects is a territorial viewer built with FastAPI, PostgreSQL/PostGIS, React, and MapLibre.
 
-## Experience Highlights
-
-### For It Software Factory - Full Stack Web Developer
-
-- Built a multi-tenant recruiting platform for employment management.
-- Worked on an internal recognition platform with badges, likes, comments, real-time feed, and feedback features.
-- Implemented authentication flows with OAuth 2.0 and JWT.
-- Improved maintainability through unit tests, clean architecture, and CI/CD automation.
-
-### Farmacity - Administrative and Operations Analysis
-
-- Managed and analyzed operational indicators such as sales, average ticket, product rotation, and stock.
-- Built internal reports and structured data in Excel to support commercial decision-making.
-
-## Featured Project
-
-### [atlas-territorial](https://github.com/andresgarcia2001/atlas-territorial)
-
-Territorial viewer for Argentine provinces built with FastAPI, PostgreSQL/PostGIS, React, and MapLibre.
-
-## Education
-
-- **Political Science - Universidad de Buenos Aires**  
-  Focus on empirical analysis, applied research, and quantitative methodology.
-
-- **Full Stack Web Development - Fundación Formar**  
-  Web interfaces, APIs, databases, testing, and full development lifecycle.
-
-- **SAP Integration Bootcamp - Accenture**  
-  SAP Integration Suite, SAP BTP, SFTP, HTTP, AMQP, OAuth 2.0, PGP encryption, monitoring, and event-driven architecture.
+This project helped me connect several areas I care about: backend development, geospatial data, databases, interactive maps, and public information. It was also a good way to bring together my technical training with my background in Social Science and territorial analysis.
 
 ## Languages
 
@@ -77,5 +38,4 @@ Territorial viewer for Argentine provinces built with FastAPI, PostgreSQL/PostGI
 ## Contact
 
 - LinkedIn: [andres-garcia1](https://www.linkedin.com/in/andres-garcia1)
-- Email: [anndres2001@gmail.com](mailto:anndres2001@gmail.com)
-
+- Email: anndres2001@gmail.com
