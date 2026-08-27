@@ -6,7 +6,7 @@ Hi, I'm Andrés Garcia
 
 I'm a developer with a background in Social Science, data analysis, and operational reporting. I build web applications, internal tools, and data-oriented solutions with a strong focus on clean code, testing, and maintainable architecture.
 
-Currently working at **For It Software Factory**, developing recruiting and internal recognition platforms with **TypeScript, React, Next.js, Node.js, PostgreSQL, Prisma, TailwindCSS, Cypress, Vitest, and GitHub Actions**.
+Currently developing at **For It Software Factory** with **TypeScript, React, Next.js, Node.js, PostgreSQL, Prisma, TailwindCSS, Cypress, Vitest, and GitHub Actions**.
 
 ## What I Do
 
